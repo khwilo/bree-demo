@@ -1,1 +1,3 @@
-# bree-demo
+# BREE DEMO
+
+Demonstrate Git
